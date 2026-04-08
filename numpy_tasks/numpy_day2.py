@@ -112,8 +112,8 @@ import numpy as np
 
 
 # Where (conditional)
-# arr = np.array([1, 2, 13, 44, 5, 56, 7, 18, 9, 21])
-# print(np.where(arr > 10, "HIGH", "LOW")) #['LOW' 'LOW' 'HIGH' 'HIGH' 'LOW' 'HIGH' 'LOW' 'HIGH' 'LOW' 'HIGH']
+arr = np.array([1, 2, 13, 44, 5, 56, 7, 18, 9, 21])
+print(np.where(arr > 10, "HIGH", "LOW")) #['LOW' 'LOW' 'HIGH' 'HIGH' 'LOW' 'HIGH' 'LOW' 'HIGH' 'LOW' 'HIGH']
 
 
 
